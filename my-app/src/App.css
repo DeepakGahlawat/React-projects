@@ -1,0 +1,180 @@
+/* =============== GLOBAL RESET =============== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ========== FULL WIDTH SECTIONS ========== */
+.header,
+.about-section,
+.projects-section,
+.contact-section,
+.footer {
+  width: 100%;
+}
+
+/* ========== INNER CENTER CONTAINER ========== */
+.header > *,
+.about-section > *,
+.projects-section > *,
+.contact-section > *,
+.footer > * {
+  max-width: 1800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =============== HEADER =============== */
+.header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: clamp(30px, 5vw, 70px);
+  text-align: center;
+}
+
+.header h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.header nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: #dbeafe;
+  text-decoration: underline;
+}
+
+/* =============== ABOUT SECTION =============== */
+.about-section {
+  padding: clamp(50px, 6vw, 90px) 20px;
+  background: white;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: clamp(1.8rem, 4vw, 2.3rem);
+  margin-bottom: 15px;
+  color: #1e40af;
+}
+
+.about-section p {
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  color: #374151;
+}
+
+/* =============== PROJECTS SECTION =============== */
+.projects-section {
+  padding: clamp(60px, 6vw, 100px) 20px;
+  background-color: #eef2ff;
+}
+
+.projects-section h2 {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.3rem);
+  color: #1e40af;
+  margin-bottom: 40px;
+}
+
+.projects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(18px, 4vw, 32px);
+}
+
+.project-item {
+  background-color: white;
+  padding: clamp(20px, 4vw, 30px);
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.project-item:hover {
+  transform: translateY(-8px);
+}
+
+.project-item h3 {
+  margin-bottom: 10px;
+  color: #111827;
+  font-size: clamp(1.05rem, 2.5vw, 1.2rem);
+}
+
+.project-item a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.project-item a:hover {
+  text-decoration: underline;
+}
+
+/* =============== CONTACT SECTION =============== */
+.contact-section {
+  padding: clamp(60px, 6vw, 100px) 20px;
+  background: white;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: clamp(1.8rem, 4vw, 2.3rem);
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+}
+
+.contact-section a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* =============== FOOTER =============== */
+.footer {
+  background-color: #0f172a;
+  color: white;
+  padding: clamp(20px, 4vw, 30px);
+  text-align: center;
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+}
